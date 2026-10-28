@@ -16,7 +16,7 @@ const amenities = [
   "Lakefront yard with firepit",
   "Spacious deck with lake views",
   "Full kitchen with dishwasher",
-  "Large dining table (seats 12)",
+  "Large dining table",
   "Cozy living room with board games",
   "Bunk rooms with nautical decor",
   "Central air, plus window units upstairs",

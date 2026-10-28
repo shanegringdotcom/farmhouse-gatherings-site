@@ -40,7 +40,7 @@ const sleeping = [
   },
   {
     title: "One table for everyone",
-    desc: "A full kitchen with a dishwasher, a charcoal grill, and a dining table that seats 12. Everybody eats together, which is most of the point.",
+    desc: "A full kitchen with a dishwasher, a charcoal grill, and a big dining table. Everybody eats together, which is most of the point.",
     rotate: 1,
     pin: "green" as const,
   },
@@ -230,7 +230,7 @@ const IndianaLakeHouseRental = () => {
                 <Polaroid
                   src={diningRoomImg}
                   alt="Dining table at The Farmhouse on Big Long Lake"
-                  caption="a table for all 12"
+                  caption="a table for everyone"
                   rotate={1.8}
                   fastener="pin"
                   pinColor="red"
