@@ -15,6 +15,7 @@ import TornSheet from "@/components/board/TornSheet";
 import Polaroid from "@/components/board/Polaroid";
 import MeritPatch from "@/components/board/MeritPatch";
 import PhotoGallery from "@/components/PhotoGallery";
+import { propertyPhotos } from "@/data/property-photos";
 import type { PinColor } from "@/components/board/PushPin";
 
 // The nine room photos as a cluster of pinned-and-taped snapshots.
@@ -80,7 +81,7 @@ const ExperienceSection = () => {
             width={s.width}
             height={s.height}
             draggable
-            onOpen={() => openAt(i)}
+            onOpen={() => openAt(Math.max(0, propertyPhotos.findIndex((p) => p.src === s.img)))}
           />
         ))}
       </div>
@@ -92,12 +93,12 @@ const ExperienceSection = () => {
           className="inline-flex items-center gap-2 bg-white text-[#2b2520] text-sm font-semibold border border-[#2b2520]/20 rounded-lg px-5 py-2.5 shadow-lifted hover:bg-[#2b2520]/5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
         >
           <Grid3x3 size={16} />
-          Show all {snapshots.length} photos
+          Show all {propertyPhotos.length} photos
         </button>
       </div>
 
       <PhotoGallery
-        photos={snapshots.map((s) => ({ src: s.img, alt: s.alt, caption: s.caption }))}
+        photos={propertyPhotos}
         open={gallery.open}
         startIndex={gallery.index}
         onClose={() => setGallery((g) => ({ ...g, open: false }))}
