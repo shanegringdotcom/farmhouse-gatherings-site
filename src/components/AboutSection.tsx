@@ -29,7 +29,7 @@ const AboutSection = () => (
           </p>
           <p>
             Four bedrooms sleep up to 12 guests — bunk rooms for the cousins,
-            a kids room with twin beds, and two rooms for the grown-ups.
+            and two rooms for the grown-ups: Grandma's room and a second bedroom.
             Two full bathrooms, a full kitchen with everything you need for big
             breakfasts, and a dining table long enough for the whole crew.
           </p>

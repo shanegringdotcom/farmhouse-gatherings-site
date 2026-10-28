@@ -28,7 +28,7 @@ const ctaClass =
 const sleeping = [
   {
     title: "Four bedrooms, up to 12",
-    desc: "Bunk rooms with nautical decor for the cousins, a kids room with twin beds, and quieter rooms for the grown-ups.",
+    desc: "Bunk rooms with nautical decor for the cousins, plus Grandma's room and a second bedroom for the grown-ups.",
     rotate: -1.2,
     pin: "red" as const,
   },

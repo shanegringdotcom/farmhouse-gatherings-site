@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "How many guests can the property accommodate?",
-    a: "The Farmhouse sleeps up to 12 guests across four bedrooms — two bunk rooms, a kids room with twin beds, and a main bedroom. There are two full bathrooms.",
+    a: "The Farmhouse sleeps up to 12 guests across four bedrooms — two bunk rooms, Grandma's room, and a second bedroom with a desk. There are two full bathrooms.",
   },
   {
     q: "Is Big Long Lake good for swimming and boating?",
