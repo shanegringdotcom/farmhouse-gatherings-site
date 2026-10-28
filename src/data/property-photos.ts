@@ -44,7 +44,7 @@ export const propertyPhotos: { src: string; alt: string; caption: string }[] = [
   { src: grandmasRoom, alt: "Bedroom with a white iron bed, blue dresser and a lake-view window", caption: "Bedroom 1 · Grandma's room" },
   { src: bedroom, alt: "Shiplap bedroom with a blue dresser and windows facing the lake", caption: "Bedroom 1 · Grandma's room" },
   { src: deskBedroom, alt: "Shiplap bedroom with an iron bed, a desk and anchor decor", caption: "Bedroom 2" },
-  { src: bunkRoom, alt: "Attic bunk room with navy-striped beds and anchor decor", caption: "Bedroom 3 · Bunk room" },
+  { src: bunkRoom, alt: "Attic bunk room with four beds in star quilts and anchor decor", caption: "Bedroom 3 · Bunk room" },
   { src: basementBunkRoom, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Bedroom 4 · Basement bunk room" },
   { src: bathroom, alt: "View through a glass shower door into a bathroom with a vanity", caption: "Bathroom 1" },
   { src: bathroomGreen, alt: "Green bathroom with a vanity and a Go Jump in the Lake sign", caption: "Bathroom 1" },
