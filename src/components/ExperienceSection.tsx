@@ -4,6 +4,9 @@ import diningImg from "@/assets/dining-room.webp";
 import livingImg from "@/assets/living-room.webp";
 import kitchenImg from "@/assets/kitchen.webp";
 import livingWideImg from "@/assets/living-room-wide.webp";
+import basementBunkImg from "@/assets/basement-bunk-room.webp";
+import bathGreenImg from "@/assets/bathroom-green.webp";
+import bathVanityImg from "@/assets/bathroom-vanity.webp";
 import BoardPanel from "@/components/board/BoardPanel";
 import StampHeading from "@/components/board/StampHeading";
 import TornSheet from "@/components/board/TornSheet";
@@ -11,7 +14,7 @@ import Polaroid from "@/components/board/Polaroid";
 import MeritPatch from "@/components/board/MeritPatch";
 import type { PinColor } from "@/components/board/PushPin";
 
-// The six room photos as a cluster of pinned-and-taped snapshots.
+// The nine room photos as a cluster of pinned-and-taped snapshots.
 const snapshots: {
   img: string;
   alt: string;
@@ -29,6 +32,9 @@ const snapshots: {
   { img: bunkImg, alt: "Bunk room with nautical decor", caption: "Bunk Rooms (cousins' quarters)", rotate: 2.2, fastener: "pin", pinColor: "green" },
   { img: kidsRoomImg, alt: "Kids room with twin beds", caption: "Kids Room — lights out means lights out", rotate: -2, fastener: "tape" },
   { img: livingWideImg, alt: "Open living and dining area", caption: "Living Area — the whole gang fits", rotate: 1.4, fastener: "pin", pinColor: "navy" },
+  { img: basementBunkImg, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Basement Bunks — twin-over-full, oars on the wall", rotate: -1.6, fastener: "tape" },
+  { img: bathGreenImg, alt: "Green bathroom with a Go Jump in the Lake sign", caption: "Bathroom — the sign says it all", rotate: 2, fastener: "pin", pinColor: "red" },
+  { img: bathVanityImg, alt: "Bathroom vanity with oak cabinets and mosaic tile backsplash", caption: "Second Bathroom — less waiting in line", rotate: -1, fastener: "pin", pinColor: "yellow" },
 ];
 
 const ExperienceSection = () => (
