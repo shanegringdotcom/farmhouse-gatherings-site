@@ -19,7 +19,7 @@ const amenities = [
   "Large dining table (seats 12)",
   "Cozy living room with board games",
   "Bunk rooms with nautical decor",
-  "Central air conditioning",
+  "Central air, plus window units upstairs",
   "Washer and dryer",
   "Free parking for multiple cars",
   "Charcoal grill",

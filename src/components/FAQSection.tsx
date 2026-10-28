@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "What amenities are included?",
-    a: "The Farmhouse comes with a full kitchen, dining table that seats 12, a living room with board games, central air conditioning, washer and dryer, free parking, a charcoal grill, a spacious deck with lake views, a lakefront yard with a firepit, and your own private dock on Big Long Lake.",
+    a: "The Farmhouse comes with a full kitchen, dining table that seats 12, a living room with board games, central air conditioning with window units in the upstairs bedrooms, washer and dryer, free parking, a charcoal grill, a spacious deck with lake views, a lakefront yard with a firepit, and your own private dock on Big Long Lake.",
   },
   {
     q: "When is the best time to visit Big Long Lake?",
