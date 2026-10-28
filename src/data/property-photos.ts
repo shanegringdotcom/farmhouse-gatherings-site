@@ -12,6 +12,7 @@ import diningRoom from "@/assets/dining-room.webp";
 import diningRoom2 from "@/assets/dining-room-2.webp";
 import kitchen from "@/assets/kitchen.webp";
 import bedroom from "@/assets/bedroom.webp";
+import grandmasRoom from "@/assets/grandmas-room.webp";
 import kidsRoom from "@/assets/kids-room.webp";
 import bunkRoom from "@/assets/bunk-room.webp";
 import basementBunkRoom from "@/assets/basement-bunk-room.webp";
@@ -38,6 +39,7 @@ export const propertyPhotos: { src: string; alt: string; caption: string }[] = [
   { src: diningRoom2, alt: "Round dining table and chairs by windows facing the lake", caption: "Dining room" },
   { src: kitchen, alt: "Kitchen with dark cabinets, white appliances and a wood floor", caption: "Kitchen" },
   { src: bedroom, alt: "Shiplap bedroom with a blue dresser and windows facing the lake", caption: "Bedroom" },
+  { src: grandmasRoom, alt: "Bedroom with a white iron bed, blue dresser and a lake-view window", caption: "Grandma's room" },
   { src: kidsRoom, alt: "Shiplap room with two twin beds in navy polka-dot bedding", caption: "Kids room" },
   { src: bunkRoom, alt: "Attic bunk room with navy-striped beds and anchor decor", caption: "Bunk room" },
   { src: basementBunkRoom, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Basement bunk room" },
