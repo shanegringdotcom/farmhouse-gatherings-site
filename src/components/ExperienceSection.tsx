@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Grid3x3 } from "lucide-react";
 import bunkImg from "@/assets/bunk-room.webp";
-import kidsRoomImg from "@/assets/kids-room.webp";
+import deskBedroomImg from "@/assets/desk-bedroom.webp";
 import diningImg from "@/assets/dining-room.webp";
 import livingImg from "@/assets/living-room.webp";
 import kitchenImg from "@/assets/kitchen.webp";
@@ -34,7 +34,7 @@ const snapshots: {
   { img: livingImg, alt: "Warm living room", caption: "Cozy Living Space — board games. Rainy afternoons. Extra blankets.", rotate: 1.8, fastener: "tape" },
   { img: kitchenImg, alt: "Kitchen", caption: "Full Kitchen — morning coffee. Big breakfasts. Late-night snacks.", rotate: -1.2, fastener: "pin", pinColor: "yellow" },
   { img: bunkImg, alt: "Bunk room with nautical decor", caption: "Bunk Rooms (cousins' quarters)", rotate: 2.2, fastener: "pin", pinColor: "green" },
-  { img: kidsRoomImg, alt: "Kids room with twin beds", caption: "Kids Room — lights out means lights out", rotate: -2, fastener: "tape" },
+  { img: deskBedroomImg, alt: "Bedroom with an iron bed, a desk and anchor decor", caption: "Bedroom 2 — a desk, if someone has to work", rotate: -2, fastener: "tape" },
   { img: livingWideImg, alt: "Open living and dining area", caption: "Living Area — the whole gang fits", rotate: 1.4, fastener: "pin", pinColor: "navy" },
   { img: basementBunkImg, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Basement Bunks — twin-over-full, oars on the wall", rotate: -1.6, fastener: "tape" },
   { img: bathGreenImg, alt: "Green bathroom with a Go Jump in the Lake sign", caption: "Bathroom — the sign says it all", rotate: 2, fastener: "pin", pinColor: "red" },

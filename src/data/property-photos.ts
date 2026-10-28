@@ -13,7 +13,7 @@ import diningRoom2 from "@/assets/dining-room-2.webp";
 import kitchen from "@/assets/kitchen.webp";
 import bedroom from "@/assets/bedroom.webp";
 import grandmasRoom from "@/assets/grandmas-room.webp";
-import kidsRoom from "@/assets/kids-room.webp";
+import deskBedroom from "@/assets/desk-bedroom.webp";
 import bunkRoom from "@/assets/bunk-room.webp";
 import basementBunkRoom from "@/assets/basement-bunk-room.webp";
 import bathroom from "@/assets/bathroom.webp";
@@ -22,7 +22,8 @@ import bathroomVanity from "@/assets/bathroom-vanity.webp";
 import laundryBath from "@/assets/laundry-bath.webp";
 
 // Every photo of the house and grounds, in photo-tour order: outside and the
-// lake first, then room by room. No people — family photos stay on /about.
+// lake first, then room by room, numbered to match the four bedrooms
+// and two full bathrooms in the copy. No people — family photos stay on /about.
 // The guest-guide driveway shots (arrow overlays) are deliberately left out.
 export const propertyPhotos: { src: string; alt: string; caption: string }[] = [
   { src: houseExterior, alt: "White two-story house with a deck, stairs and patio furniture", caption: "The house" },
@@ -38,13 +39,13 @@ export const propertyPhotos: { src: string; alt: string; caption: string }[] = [
   { src: diningRoom, alt: "Sunroom dining table with windsor chairs and lake-view windows", caption: "Dining room" },
   { src: diningRoom2, alt: "Round dining table and chairs by windows facing the lake", caption: "Dining room" },
   { src: kitchen, alt: "Kitchen with dark cabinets, white appliances and a wood floor", caption: "Kitchen" },
-  { src: bedroom, alt: "Shiplap bedroom with a blue dresser and windows facing the lake", caption: "Bedroom" },
-  { src: grandmasRoom, alt: "Bedroom with a white iron bed, blue dresser and a lake-view window", caption: "Grandma's room" },
-  { src: kidsRoom, alt: "Shiplap room with two twin beds in navy polka-dot bedding", caption: "Kids room" },
-  { src: bunkRoom, alt: "Attic bunk room with navy-striped beds and anchor decor", caption: "Bunk room" },
-  { src: basementBunkRoom, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Basement bunk room" },
-  { src: bathroom, alt: "View through a glass shower door into a bathroom with a vanity", caption: "Bathroom" },
-  { src: bathroomGreen, alt: "Green bathroom with a vanity and a Go Jump in the Lake sign", caption: "Bathroom" },
-  { src: bathroomVanity, alt: "Bathroom with an oak vanity and mosaic tile backsplash", caption: "Bathroom" },
+  { src: grandmasRoom, alt: "Bedroom with a white iron bed, blue dresser and a lake-view window", caption: "Bedroom 1 · Grandma's room" },
+  { src: bedroom, alt: "Shiplap bedroom with a blue dresser and windows facing the lake", caption: "Bedroom 1 · Grandma's room" },
+  { src: deskBedroom, alt: "Shiplap bedroom with an iron bed, a desk and anchor decor", caption: "Bedroom 2" },
+  { src: bunkRoom, alt: "Attic bunk room with navy-striped beds and anchor decor", caption: "Bedroom 3 · Bunk room" },
+  { src: basementBunkRoom, alt: "Basement bedroom with a twin-over-full bunk bed and oars on the wall", caption: "Bedroom 4 · Basement bunk room" },
+  { src: bathroom, alt: "View through a glass shower door into a bathroom with a vanity", caption: "Bathroom 1" },
+  { src: bathroomGreen, alt: "Green bathroom with a vanity and a Go Jump in the Lake sign", caption: "Bathroom 1" },
+  { src: bathroomVanity, alt: "Bathroom with an oak vanity and mosaic tile backsplash", caption: "Bathroom 2" },
   { src: laundryBath, alt: "Laundry room with washer, dryer and folded beach towels", caption: "Laundry" },
 ];
