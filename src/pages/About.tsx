@@ -6,9 +6,9 @@ import Polaroid from "@/components/board/Polaroid";
 import PushPin from "@/components/board/PushPin";
 import Tape from "@/components/board/Tape";
 import StampHeading from "@/components/board/StampHeading";
-import houseImg from "@/assets/house-exterior.webp";
 import familyImg from "@/assets/family-dock.webp";
 import familyLivingRoomImg from "@/assets/family-livingroom.webp";
+import familySnowImg from "@/assets/family.webp";
 
 const About = () => {
   return (
@@ -29,8 +29,8 @@ const About = () => {
                 <Tape className="-top-3 -left-4" rotate={-38} />
                 <Tape className="-top-3 -right-4" rotate={38} />
                 <img
-                  src={houseImg}
-                  alt="The Farmhouse at Big Long Lake exterior"
+                  src={familyLivingRoomImg}
+                  alt="Three generations of the Gring family gathered in the living room at The Farmhouse"
                   className="w-full aspect-[3/2] object-cover border-[6px] border-white shadow-pinned"
                   loading="eager"
                   width={1280}
@@ -64,9 +64,9 @@ const About = () => {
                   className="sm:col-span-2"
                 />
                 <Polaroid
-                  src={familyLivingRoomImg}
-                  alt="Three generations of the Gring family gathered in the living room at The Farmhouse"
-                  caption="the whole crew, living-room edition"
+                  src={familySnowImg}
+                  alt="Laura, Shane, Kyle, and Scott Gring outdoors in the snow among evergreens"
+                  caption="the four of us, winter edition"
                   rotate={1.5}
                   fastener="tape"
                   draggable
