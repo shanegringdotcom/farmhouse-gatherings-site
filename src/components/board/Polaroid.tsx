@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { m, useReducedMotion } from "motion/react";
 import { useIsFinePointer } from "@/hooks/use-fine-pointer";
 import PushPin, { type PinColor } from "./PushPin";
@@ -21,6 +22,7 @@ const Polaroid = ({
   width = 1280,
   height = 849,
   loading = "lazy",
+  onOpen,
 }: {
   src: string;
   alt: string;
@@ -34,16 +36,37 @@ const Polaroid = ({
   width?: number;
   height?: number;
   loading?: "lazy" | "eager";
+  onOpen?: () => void;
 }) => {
   const finePointer = useIsFinePointer();
   const reducedMotion = useReducedMotion();
   const canDrag = draggable && finePointer && !reducedMotion;
+
+  // Framer's tap gesture is already meant to be suppressed by an in-progress
+  // drag, but the decorative drag here is easy to nudge without crossing
+  // Framer's own drag threshold — this ref is a belt-and-suspenders guard so
+  // a drag never also opens the gallery.
+  const draggedRef = useRef(false);
+
+  const handleTap = () => {
+    if (!draggedRef.current) onOpen?.();
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === "Enter" || e.key === " ") {
+      if (e.key === " ") e.preventDefault();
+      onOpen?.();
+    }
+  };
 
   return (
     <m.figure
       drag={canDrag}
       dragConstraints={{ left: -60, right: 60, top: -60, bottom: 60 }}
       dragElastic={0.35}
+      onDragStart={() => {
+        draggedRef.current = true;
+      }}
       whileDrag={{ scale: 1.04, zIndex: 30, boxShadow: "0 18px 36px rgba(0,0,0,0.35)" }}
       whileHover={
         fastener === "pin"
@@ -52,7 +75,15 @@ const Polaroid = ({
       }
       transition={{ type: "spring", stiffness: 260, damping: 14 }}
       style={{ rotate, transformOrigin: "50% 12px" }}
-      className={`relative bg-white p-3 pb-3 shadow-pinned select-none ${canDrag ? "cursor-grab" : ""} ${className}`}
+      className={`relative bg-white p-3 pb-3 shadow-pinned select-none ${canDrag ? "cursor-grab" : onOpen ? "cursor-zoom-in" : ""} ${onOpen ? "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary" : ""} ${className}`}
+      onTapStart={() => {
+        draggedRef.current = false;
+      }}
+      onTap={onOpen ? handleTap : undefined}
+      role={onOpen ? "button" : undefined}
+      tabIndex={onOpen ? 0 : undefined}
+      aria-label={onOpen ? `View photo: ${alt}` : undefined}
+      onKeyDown={onOpen ? handleKeyDown : undefined}
     >
       {fastener === "pin" && (
         <PushPin

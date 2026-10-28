@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { Grid3x3 } from "lucide-react";
 import bunkImg from "@/assets/bunk-room.webp";
 import kidsRoomImg from "@/assets/kids-room.webp";
 import diningImg from "@/assets/dining-room.webp";
@@ -12,6 +14,7 @@ import StampHeading from "@/components/board/StampHeading";
 import TornSheet from "@/components/board/TornSheet";
 import Polaroid from "@/components/board/Polaroid";
 import MeritPatch from "@/components/board/MeritPatch";
+import PhotoGallery from "@/components/PhotoGallery";
 import type { PinColor } from "@/components/board/PushPin";
 
 // The nine room photos as a cluster of pinned-and-taped snapshots.
@@ -37,46 +40,70 @@ const snapshots: {
   { img: bathVanityImg, alt: "Bathroom vanity with oak cabinets and mosaic tile backsplash", caption: "Second Bathroom — less waiting in line", rotate: -1, fastener: "pin", pinColor: "yellow" },
 ];
 
-const ExperienceSection = () => (
-  <BoardPanel id="experience">
-    <div className="relative text-center mb-12 max-w-xl mx-auto">
-      <StampHeading className="text-2xl sm:text-4xl mb-5">The Experience</StampHeading>
-      <TornSheet
-        variant="white"
-        rotate={0.8}
-        className="inline-block px-6 py-3 max-w-md mx-auto"
-      >
-        <p className="font-hand text-xl sm:text-2xl text-[#2b2520]/80">
-          Everything you need. Nothing you don't.
-        </p>
-      </TornSheet>
-      <MeritPatch
-        icon="paddle"
-        label="Paddling merit patch"
-        felt="cream"
-        rotate={10}
-        className="absolute -top-3 right-0 hidden sm:block pointer-events-none"
-      />
-    </div>
+const ExperienceSection = () => {
+  const [gallery, setGallery] = useState({ open: false, index: 0 });
+  const openAt = (index: number) => setGallery({ open: true, index });
 
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
-      {snapshots.map((s) => (
-        <Polaroid
-          key={s.alt}
-          src={s.img}
-          alt={s.alt}
-          caption={s.caption}
-          rotate={s.rotate}
-          fastener={s.fastener}
-          pinColor={s.pinColor}
-          imgClassName={s.portrait ? "aspect-[3/4]" : "aspect-[4/3]"}
-          width={s.width}
-          height={s.height}
-          draggable
+  return (
+    <BoardPanel id="experience">
+      <div className="relative text-center mb-12 max-w-xl mx-auto">
+        <StampHeading className="text-2xl sm:text-4xl mb-5">The Experience</StampHeading>
+        <TornSheet
+          variant="white"
+          rotate={0.8}
+          className="inline-block px-6 py-3 max-w-md mx-auto"
+        >
+          <p className="font-hand text-xl sm:text-2xl text-[#2b2520]/80">
+            Everything you need. Nothing you don't.
+          </p>
+        </TornSheet>
+        <MeritPatch
+          icon="paddle"
+          label="Paddling merit patch"
+          felt="cream"
+          rotate={10}
+          className="absolute -top-3 right-0 hidden sm:block pointer-events-none"
         />
-      ))}
-    </div>
-  </BoardPanel>
-);
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
+        {snapshots.map((s, i) => (
+          <Polaroid
+            key={s.alt}
+            src={s.img}
+            alt={s.alt}
+            caption={s.caption}
+            rotate={s.rotate}
+            fastener={s.fastener}
+            pinColor={s.pinColor}
+            imgClassName={s.portrait ? "aspect-[3/4]" : "aspect-[4/3]"}
+            width={s.width}
+            height={s.height}
+            draggable
+            onOpen={() => openAt(i)}
+          />
+        ))}
+      </div>
+
+      <div className="text-center mt-12">
+        <button
+          type="button"
+          onClick={() => openAt(0)}
+          className="inline-flex items-center gap-2 bg-white text-[#2b2520] text-sm font-semibold border border-[#2b2520]/20 rounded-lg px-5 py-2.5 shadow-lifted hover:bg-[#2b2520]/5 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+        >
+          <Grid3x3 size={16} />
+          Show all {snapshots.length} photos
+        </button>
+      </div>
+
+      <PhotoGallery
+        photos={snapshots.map((s) => ({ src: s.img, alt: s.alt, caption: s.caption }))}
+        open={gallery.open}
+        startIndex={gallery.index}
+        onClose={() => setGallery((g) => ({ ...g, open: false }))}
+      />
+    </BoardPanel>
+  );
+};
 
 export default ExperienceSection;
