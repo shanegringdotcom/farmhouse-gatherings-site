@@ -8,6 +8,7 @@ import dock from "@/assets/dock.webp";
 import livingRoom from "@/assets/living-room.webp";
 import livingRoom3 from "@/assets/living-room-3.webp";
 import livingRoomWide from "@/assets/living-room-wide.webp";
+import gameShelf from "@/assets/game-shelf.webp";
 import diningRoom from "@/assets/dining-room.webp";
 import diningRoom2 from "@/assets/dining-room-2.webp";
 import kitchen from "@/assets/kitchen.webp";
@@ -36,6 +37,7 @@ export const propertyPhotos: { src: string; alt: string; caption: string }[] = [
   { src: livingRoom, alt: "Wood-paneled living room with leather couches and a wood stove", caption: "Living room" },
   { src: livingRoom3, alt: "Living room with leather couches, wood stove and blue ottoman", caption: "Living room" },
   { src: livingRoomWide, alt: "Living room open to the dining area", caption: "Living and dining" },
+  { src: gameShelf, alt: "Shelves of board games and puzzles with a wooden four-in-a-row game", caption: "Games and puzzles" },
   { src: diningRoom, alt: "Sunroom dining table with windsor chairs and lake-view windows", caption: "Dining room" },
   { src: diningRoom2, alt: "Round dining table and chairs by windows facing the lake", caption: "Dining room" },
   { src: kitchen, alt: "Kitchen with dark cabinets, white appliances and a wood floor", caption: "Kitchen" },
