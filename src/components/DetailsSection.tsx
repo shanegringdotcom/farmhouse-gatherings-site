@@ -22,7 +22,7 @@ const amenities = [
   "Central air, plus window units upstairs",
   "Washer and dryer",
   "Free parking for multiple cars",
-  "Charcoal grill",
+  "Gas grill",
 ];
 
 const rules = [

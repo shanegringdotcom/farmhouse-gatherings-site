@@ -40,7 +40,7 @@ const sleeping = [
   },
   {
     title: "One table for everyone",
-    desc: "A full kitchen with a dishwasher, a charcoal grill, and a big dining table. Everybody eats together, which is most of the point.",
+    desc: "A full kitchen with a dishwasher, a gas grill, and a big dining table. Everybody eats together, which is most of the point.",
     rotate: 1,
     pin: "green" as const,
   },
