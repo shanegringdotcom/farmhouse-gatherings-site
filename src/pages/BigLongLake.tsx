@@ -84,7 +84,7 @@ const BigLongLake = () => {
                 LaGrange County, Indiana
               </p>
               <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-[#2b2520] leading-[0.95] mb-6">
-                Big Long Lake Vacation Rental Guide
+                Big Long Lake, Indiana: A Vacation Rental Guide
               </h1>
               <div className="relative">
                 <Tape className="-top-3 -left-4" rotate={-38} />

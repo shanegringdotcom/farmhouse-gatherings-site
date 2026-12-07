@@ -386,7 +386,7 @@ const routes = [
   {
     path: "/big-long-lake",
     out: "big-long-lake.html",
-    title: "Big Long Lake Guide | Things to Do, Fishing & Events, Wolcottville IN",
+    title: "Big Long Lake, Indiana: Things to Do, Fishing & Events",
     description:
       "A guide to Big Long Lake in Wolcottville, Indiana — swimming, boating, fishing, kayaking, the public access boat launch, a lake map, seasonal events, and staying lakefront at The Farmhouse.",
     jsonLd: guideJsonLd,
