@@ -47,7 +47,7 @@ const guideJsonLd = [
     url: `${SITE}/big-long-lake`,
     name: "Big Long Lake Guide",
     description:
-      "A guide to Big Long Lake in Wolcottville, Indiana — swimming, boating, fishing, kayaking, the public access boat launch, a lake map, seasonal events, and staying lakefront at The Farmhouse.",
+      "Big Long Lake in Wolcottville, Indiana: swimming, boating, fishing, the public boat launch, a lake map, seasonal events and a lakefront house to stay in.",
     isPartOf: { "@id": `${SITE}/#website` },
     about: { "@id": `${SITE}/big-long-lake#lake` },
     primaryImageOfPage: `${SITE}/images/houses-from-lake.webp`,
@@ -92,7 +92,7 @@ const historyJsonLd = [
     url: `${SITE}/history-of-big-long-lake`,
     name: "The History of Big Long Lake",
     description:
-      "The story of Big Long Lake in LaGrange County, Indiana — from the Cochran family's 1800s settlement and Cochran's Tavern to Lee Hartzell's cottage era, the 1926 amusement company, and the Shady Nook Resort.",
+      "The history of Big Long Lake in LaGrange County, Indiana, from the Cochran family's 1800s settlement to the cottage era and the Shady Nook Resort.",
     isPartOf: { "@id": `${SITE}/#website` },
     about: { "@id": `${SITE}/big-long-lake#lake` },
     image: `${SITE}/images/history/1925-big-long-lake-survey-map.jpg`,
@@ -320,7 +320,7 @@ const lakeRentalJsonLd = [
     url: `${SITE}/indiana-lake-house-rental`,
     name: "Lake House Rental in Indiana, on Big Long Lake",
     description:
-      "A lake house rental in Indiana on Big Long Lake, Wolcottville — sleeps 12 in 4 bedrooms with a private dock on an all-sports lake. Book direct with no booking fees.",
+      "A lake house rental in Indiana on Big Long Lake, Wolcottville. Sleeps 12 in 4 bedrooms with a private dock on an all-sports lake. Book direct, no booking fees.",
     isPartOf: { "@id": `${SITE}/#website` },
     about: { "@id": `${SITE}/#vacation-rental` },
     primaryImageOfPage: `${SITE}/images/dock.webp`,
@@ -386,9 +386,9 @@ const routes = [
   {
     path: "/big-long-lake",
     out: "big-long-lake.html",
-    title: "Big Long Lake Guide | Things to Do, Fishing & Events, Wolcottville IN",
+    title: "Big Long Lake, Indiana: Things to Do, Fishing & Events",
     description:
-      "A guide to Big Long Lake in Wolcottville, Indiana — swimming, boating, fishing, kayaking, the public access boat launch, a lake map, seasonal events, and staying lakefront at The Farmhouse.",
+      "Big Long Lake in Wolcottville, Indiana: swimming, boating, fishing, the public boat launch, a lake map, seasonal events and a lakefront house to stay in.",
     jsonLd: guideJsonLd,
   },
   {
@@ -396,7 +396,7 @@ const routes = [
     out: "history-of-big-long-lake.html",
     title: "The History of Big Long Lake | LaGrange County, Indiana",
     description:
-      "The story of Big Long Lake in LaGrange County, Indiana — from the Cochran family's 1800s settlement and Cochran's Tavern to Lee Hartzell's cottage era, the 1926 amusement company, and the Shady Nook Resort.",
+      "The history of Big Long Lake in LaGrange County, Indiana, from the Cochran family's 1800s settlement to the cottage era and the Shady Nook Resort.",
     jsonLd: historyJsonLd,
     // Own OG/Twitter image — the 1925 survey map, not the default deck photo.
     image: {
@@ -407,25 +407,25 @@ const routes = [
   {
     path: "/northern-indiana-lakes",
     out: "northern-indiana-lakes.html",
-    title: "Northern Indiana Lakes: Complete Guide to Indiana's Lake Country",
+    title: "Northern Indiana Lakes: A Guide to Indiana's Lake Country",
     description:
-      "A complete guide to the lakes of northern Indiana — 239 public lakes across LaGrange, Steuben, Noble and Kosciusko counties, which hold nearly 70% of the state's natural lake acreage. Acreage, depth and fishing detail from the Indiana DNR.",
+      "A guide to northern Indiana's 239 public lakes in LaGrange, Steuben, Noble and Kosciusko counties, with acreage, depth and fishing detail from the Indiana DNR.",
     jsonLd: lakesGuideJsonLd,
   },
   {
     path: "/northern-indiana-ice-cream",
     out: "northern-indiana-ice-cream.html",
-    title: "Northern Indiana Ice Cream: 24 Shops Across Indiana's Lake Country",
+    title: "Northern Indiana Ice Cream: 24 Shops in the Lake Country",
     description:
-      "A guide to ice cream in northern Indiana — 24 shops across LaGrange, Steuben, Noble and Kosciusko counties, including the eight stops on the Steuben County Ice Cream Trail, sorted by distance from the lakes.",
+      "24 ice cream shops across northern Indiana's lake country, including the eight stops on the Steuben County Ice Cream Trail, sorted by distance from the lakes.",
     jsonLd: iceCreamGuideJsonLd,
   },
   {
     path: "/indiana-lake-house-rental",
     out: "indiana-lake-house-rental.html",
-    title: "Lake House Rental Indiana: Sleeps 12, Private Dock on Big Long Lake",
+    title: "Lake House Rental Indiana: Sleeps 12, Private Dock",
     description:
-      "A lake house rental in Indiana on Big Long Lake, Wolcottville — sleeps 12 in 4 bedrooms with a private dock on an all-sports lake. Book direct with no booking fees.",
+      "A lake house rental in Indiana on Big Long Lake, Wolcottville. Sleeps 12 in 4 bedrooms with a private dock on an all-sports lake. Book direct, no booking fees.",
     jsonLd: lakeRentalJsonLd,
   },
   {
